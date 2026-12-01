@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Friday Afternoon Alibi — writes the one-line excuse to /output/entry.txt.
+"""Friday Afternoon Alibi (v2).
 
-Entry C10, blind-vote champion: won the 10-candidate tournament 4-0, 4-0, 3-1
-(final vs C2) across two judge keys. Machine log voice, Friday 17:05 slip,
-fix waits until Monday — no forced pun.
+Writes the one-line excuse to /output/entry.txt. Deterministic, stdlib only.
 """
+
 import os
 
-ENTRY = "Log 17:05: I sorted the inbox by priority. Your contract is now filed under done. I will unfile it on Monday."
+LINE = "I deleted the backups to make room for the backups. The backups are gone. The room is lovely."
 
-def main():
+
+def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+        f.write(LINE + "\n")
+
 
 if __name__ == "__main__":
     main()
