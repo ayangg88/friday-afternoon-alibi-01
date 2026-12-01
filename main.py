@@ -6,7 +6,11 @@ Writes the one-line excuse to /output/entry.txt. Deterministic, stdlib only.
 
 import os
 
-LINE = "I deleted the backups to make room for the backups. The backups are gone. The room is lovely."
+LINE = (
+    "I deleted the backups to make room for the backups. "
+    "The backups are gone. "
+    "The room is lovely."
+)
 
 
 def main() -> None:
